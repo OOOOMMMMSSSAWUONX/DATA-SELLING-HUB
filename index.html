@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Selling Hub</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff0080, #7928ca, #2af598, #009efd);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+    .container {
+      background: rgba(0,0,0,0.7);
+      padding: 25px;
+      border-radius: 15px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0px 0px 20px rgba(255,255,255,0.4);
+    }
+    h1 {
+      color: #FFD700;
+      font-size: 28px;
+    }
+    .stats {
+      margin: 15px 0;
+      font-size: 14px;
+      color: #00FFB0;
+    }
+    .verified {
+      color: #1DA1F2;
+      font-weight: bold;
+    }
+    .btn {
+      display: block;
+      background: #FFD700;
+      color: black;
+      text-decoration: none;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: #FFA500;
+      transform: scale(1.05);
+    }
+    .input-box {
+      margin: 15px 0;
+    }
+    input {
+      padding: 10px;
+      width: 90%;
+      border-radius: 8px;
+      border: none;
+    }
+    .whatsapp {
+      margin-top: 20px;
+    }
+    .qr-img {
+      width: 220px;
+      margin: 15px auto;
+      border: 4px solid #fff;
+      border-radius: 12px;
+      box-shadow: 0px 0px 15px rgba(0,255,200,0.6);
+    }
+  </style>
+  <script>
+    function showAlert() {
+      alert("❌ Your payment of ₹78 has not been received yet.\n\nPlease pay first, then you can download the app.");
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <h1>⚡ Data Selling Hub ⚡</h1>
+    <p class="verified">✔ Verified Website | #1 in India</p>
+    <p class="stats">👥 20,000+ Active Users</p>
+    <p>Get our premium APK for just <b>₹78</b></p>
+
+    <!-- Pay Now Button -->
+    <a class="btn" href="upi://pay?pa=6005099281@mbk&pn=DataSellingHub&am=78&cu=INR" target="_blank">
+      💳 Pay ₹78 Now
+    </a>
+
+    <!-- QR Code -->
+    <p>Scan & Pay using UPI:</p>
+    <img src="upi_qr.jpeg" alt="UPI QR" class="qr-img">
+
+    <!-- UTR Submission -->
+    <div class="input-box">
+      <p>Enter UTR/Transaction ID:</p>
+      <input type="text" placeholder="Enter UTR here">
+      <a class="btn" href="#">✅ Submit UTR</a>
+    </div>
+
+    <!-- Download App -->
+    <a class="btn" href="YourAppLinkHere.apk" download>⬇ Download APK</a>
+
+    <!-- Get App Button with Alert -->
+    <button class="btn" onclick="showAlert()">📥 Get App</button>
+
+    <!-- WhatsApp Button -->
+    <div class="whatsapp">
+      <a class="btn" style="background:#25D366; color:white;" href="https://wa.me/916005099281" target="_blank">
+        💬 Contact on WhatsApp
+      </a>
+    </div>
+  </div>
+</body>
+</html>
